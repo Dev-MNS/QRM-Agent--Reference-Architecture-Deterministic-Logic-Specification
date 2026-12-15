@@ -1,0 +1,16 @@
+{
+  "artifact_id": "FORMALITY-DRIVERS-v1.0",
+  "formality_order": ["F1", "F2", "F3", "F4"],
+  "contribution": {
+    "I": {"1": "F1", "2": "F1", "3": "F2", "4": "F3", "5": "F3"},
+    "U": {"1": "F1", "2": "F2", "3": "F2", "4": "F3", "5": "F4"},
+    "C": {"1": "F1", "2": "F1", "3": "F2", "4": "F3", "5": "F4"}
+  },
+  "floors": [
+    {"when": {"hazard_flags_any": ["PATIENT_HARM", "CRITICAL_DI", "CRITICAL_SUPPLY"]}, "min": "F3"}
+  ],
+  "combo_floors": [
+    {"when": {"I_eq": 5, "U_min": 4}, "min": "F4"}
+  ],
+  "reconciliation_min": {"CRITICAL": "F3", "HIGH": "F3", "MEDIUM": "F2", "LOW": "F1"}
+}
