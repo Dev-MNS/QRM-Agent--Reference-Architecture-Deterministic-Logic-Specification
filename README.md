@@ -7,7 +7,6 @@
 | **Status** | DRAFT — pending site calibration and Quality Unit approval |
 | **Owner** | PQIMS Compliance Architecture |
 | **Regulatory anchors** | ICH Q9(R1), ICH Q10, EU GMP Annex 11 / 21 CFR Part 11, ALCOA+, GAMP 5 (2nd ed.) / CSA |
-| **Default tool / scales** | FMEA / FMECA, ordinal scales 1–5 (configurable) |
 | **Reference scenario** | Data integrity failure in a non-sterile QC laboratory |
 
 ---
@@ -435,6 +434,7 @@ What you, as an inspector, would demand from any vendor selling "AI-QRM" — and
 | Knowledge policy (TTL, de-escalation) | `KNOWLEDGE-POLICY-v1.0` | Same |
 
 **Rules:** no policy lives in prompts; every record pins the artifact versions and KB snapshot used at decision time (enabling replay); any policy change triggers a new version, impact assessment, targeted re-validation, and QU approval before it becomes effective.
+
 **## 15.File tree**
 pqims_qrm/
 ├── formality_engine.py        # pure deterministic functions (F-, R-, K-series)
